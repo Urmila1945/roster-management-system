@@ -1,6 +1,8 @@
 import { readDutyData } from "../lib/supabaseData";
 import styles from "../page.module.css";
 
+export const dynamic = "force-dynamic";
+
 export default async function Fragile() {
   const month = new Date().toISOString().slice(0, 7);
   const result = await readDutyData(month);

@@ -4,6 +4,8 @@ import { validate } from "@/engine/validate";
 import { suggest } from "@/engine/suggest";
 import styles from "../page.module.css";
 
+export const dynamic = "force-dynamic";
+
 export default async function Changes({
   searchParams,
 }: {

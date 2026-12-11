@@ -2,6 +2,8 @@ import { readDutyData } from "../lib/supabaseData";
 import { validate } from "@/engine/validate";
 import styles from "../page.module.css";
 
+export const dynamic = "force-dynamic";
+
 export default async function Today({
   searchParams,
 }: {

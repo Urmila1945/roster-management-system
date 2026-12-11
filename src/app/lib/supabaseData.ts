@@ -48,7 +48,8 @@ async function rows(
       },
     );
     if (!response.ok) {
-      return { rows: [], error: `${table}: ${response.status}` };
+      const body = await response.text();
+      return { rows: [], error: `${table}: ${response.status} ${body}` };
     }
     return { rows: (await response.json()) as Row[] };
   } catch (error) {

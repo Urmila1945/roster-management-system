@@ -2,6 +2,8 @@ import { readDutyData } from "../lib/supabaseData";
 import { monthDates } from "@/engine/rules";
 import styles from "../page.module.css";
 
+export const dynamic = "force-dynamic";
+
 export default async function Person({
   searchParams,
 }: {
