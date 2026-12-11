@@ -1,13 +1,38 @@
 :root {
   color-scheme: light;
-  --board: #eef1f0;
-  --tile: #ffffff;
-  --ink: #17262b;
-  --rail: #1f4e5a;
-  --gap: #c2331f;
-  --warn: #e2a100;
-  --cover: #2f7d5b;
-  --backup: #5b4b9a;
+
+  /* Core palette */
+  --board:   #f0f4f8;
+  --tile:    #ffffff;
+  --ink:     #0f1f2e;
+  --ink-2:   #3d5a6c;
+  --ink-3:   #6b8899;
+
+  /* Brand */
+  --rail:        #0f3d52;
+  --rail-mid:    #1a5c78;
+  --rail-light:  #2a7fa8;
+  --rail-glow:   rgba(42, 127, 168, 0.35);
+
+  /* Status */
+  --cover:   #1a7a4a;
+  --cover-2: #22a362;
+  --gap:     #d63b24;
+  --warn:    #d97706;
+  --backup:  #6d4fc2;
+
+  /* Surfaces */
+  --glass:        rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.55);
+  --shadow-sm:    0 1px 3px rgba(15, 31, 46, 0.08), 0 1px 2px rgba(15, 31, 46, 0.06);
+  --shadow-md:    0 4px 16px rgba(15, 31, 46, 0.10), 0 2px 6px rgba(15, 31, 46, 0.07);
+  --shadow-lg:    0 12px 40px rgba(15, 31, 46, 0.14), 0 4px 12px rgba(15, 31, 46, 0.08);
+  --radius:       10px;
+  --radius-sm:    6px;
+
+  /* Transitions */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
   background: var(--board);
   color: var(--ink);
   font-family: var(--font-interface), "Segoe UI", Arial, sans-serif;
@@ -17,12 +42,44 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
-* {
+*, *::before, *::after {
   box-sizing: border-box;
 }
 
-html,
-body {
+html, body {
   min-height: 100%;
   margin: 0;
+}
+
+/* ── Animated mesh background ── */
+body {
+  background-color: #e8f0f7;
+  background-image:
+    radial-gradient(ellipse 80% 60% at 10% 0%,   rgba(42, 127, 168, 0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 90% 10%,  rgba(26, 122, 74,  0.12) 0%, transparent 55%),
+    radial-gradient(ellipse 70% 60% at 50% 100%, rgba(109, 79, 194, 0.10) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 80% 60%,  rgba(42, 127, 168, 0.08) 0%, transparent 50%);
+  background-attachment: fixed;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(15, 61, 82, 0.22); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(15, 61, 82, 0.38); }
+
+/* ── Focus ring ── */
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--rail-light);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+/* ── Selection ── */
+::selection {
+  background: rgba(42, 127, 168, 0.22);
+  color: var(--ink);
 }
