@@ -1,0 +1,1082 @@
+.appShell {
+  min-height: 100vh;
+  background: var(--board);
+}
+
+.topRail {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  color: #fff;
+  background: var(--rail);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.railNav {
+  display: flex;
+  height: 44px;
+  align-items: center;
+  gap: 2px;
+}
+
+.railNav a,
+.brandMark {
+  color: #fff;
+  text-decoration: none;
+}
+
+.railNav a {
+  display: grid;
+  height: 44px;
+  place-items: center;
+  padding: 0 12px;
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.railNav a:hover,
+.railNav a:focus-visible {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.brandMark {
+  font-family: var(--font-display), "Trebuchet MS", sans-serif;
+  font-size: 15px;
+  font-weight: 750;
+  letter-spacing: -0.01em;
+}
+
+.railStatus {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.92;
+}
+
+.main {
+  width: min(1680px, 100%);
+  margin: 0 auto;
+  padding: 22px 28px 36px;
+}
+
+.headingRow,
+.sectionHeader,
+.controls,
+.coverageSummary,
+.monthControl,
+.podForm,
+.drawerHeader,
+.drawerMeta {
+  display: flex;
+  align-items: center;
+}
+
+.headingRow {
+  justify-content: space-between;
+  min-height: 76px;
+  border-bottom: 1px solid #b9c5c2;
+  margin-bottom: 16px;
+}
+
+.eyebrow,
+.drawerKicker {
+  margin: 0 0 3px;
+  color: #52666a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.headingRow h1 {
+  margin: 0;
+  font-family: var(--font-display), "Trebuchet MS", sans-serif;
+  font-size: clamp(30px, 3vw, 44px);
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.controls {
+  gap: 10px;
+}
+
+.monthControl {
+  border: 1px solid #9fada9;
+  background: var(--tile);
+}
+
+.monthControl button {
+  width: 38px;
+  height: 38px;
+  border: 0;
+  background: var(--tile);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.monthControl button + button {
+  border-left: 1px solid #cbd3d1;
+}
+
+.podForm {
+  height: 40px;
+  gap: 8px;
+  padding-left: 10px;
+  border: 1px solid #9fada9;
+  background: var(--tile);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.podForm select {
+  height: 38px;
+  min-width: 150px;
+  border: 0;
+  border-left: 1px solid #cbd3d1;
+  padding: 0 34px 0 10px;
+  background: var(--tile);
+  color: var(--ink);
+  font: inherit;
+}
+
+.previewBanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 12px;
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 1px solid #cfb13f;
+  border-left: 5px solid var(--warn);
+  background: #fffaf0;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.previewBanner button,
+.repairButton,
+.drawerHeader button,
+.drawer button,
+.fixList button {
+  min-height: 34px;
+  border: 1px solid #8fa09c;
+  background: var(--tile);
+  color: var(--ink);
+  font: 700 12px var(--font-interface), "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+
+.actionMessage {
+  margin: 0 0 12px;
+  border-left: 3px solid var(--rail);
+  padding: 7px 10px;
+  background: var(--tile);
+  color: #34494e;
+  font-size: 12px;
+}
+
+.coverageSection,
+.boardSection {
+  border: 1px solid #aebbb7;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.coverageSection {
+  margin-bottom: 14px;
+}
+
+.sectionHeader {
+  justify-content: space-between;
+  min-height: 48px;
+  padding: 8px 10px 8px 14px;
+  border-bottom: 1px solid #b6c2bf;
+  background: var(--tile);
+}
+
+.sectionHeader h2,
+.drawer h2,
+.drawer h3 {
+  margin: 0;
+  font-family: var(--font-display), "Trebuchet MS", sans-serif;
+  letter-spacing: -0.025em;
+}
+
+.sectionHeader h2 {
+  font-size: 18px;
+}
+
+.coverageSummary {
+  gap: 14px;
+  color: #52666a;
+  font-size: 12px;
+}
+
+.coverageSummary span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.coverageSummary strong {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.coverKey,
+.gapKey {
+  width: 18px;
+  height: 8px;
+  display: inline-block;
+  border: 1px solid var(--cover);
+  background: var(--cover);
+}
+
+.gapKey {
+  border-color: var(--gap);
+  background: var(--gap);
+}
+
+.coverageScroller,
+.boardScroller {
+  overflow: auto;
+  scrollbar-width: thin;
+}
+
+.coverageGrid {
+  min-width: 1060px;
+  padding: 8px 12px 10px 0;
+}
+
+.coverageRow {
+  display: grid;
+  grid-template-columns: 180px minmax(850px, 1fr);
+  align-items: center;
+  min-height: 38px;
+}
+
+.coverageLabel {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  border-right: 1px solid #c3cecb;
+  background: var(--board);
+  color: #40545a;
+  font-size: 11px;
+  font-weight: 750;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.continuousStrip {
+  display: grid;
+  grid-template-columns: repeat(31, minmax(24px, 1fr));
+  align-items: stretch;
+  height: 26px;
+  border-block: 1px solid #c0cbc8;
+  background: var(--tile);
+}
+
+.coverSegment,
+.gapSegment {
+  position: relative;
+  min-width: 24px;
+  border: 0;
+  border-right: 1px solid rgba(23, 38, 43, 0.12);
+  background: var(--cover);
+  color: #fff;
+  font: 700 9px var(--font-interface), "Segoe UI", sans-serif;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.coverSegment span,
+.gapSegment span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  opacity: 0.8;
+}
+
+.gapSegment {
+  background: #fff3f0;
+  color: var(--gap);
+  cursor: pointer;
+}
+
+.gapSegment::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  background: var(--gap);
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.closedSegment {
+  min-width: 24px;
+  border-right: 1px solid #d5ddda;
+  background:
+    repeating-linear-gradient(135deg, #e1e7e5 0, #e1e7e5 3px, #d6dfdc 3px, #d6dfdc 4px);
+  color: #56696d;
+  font: 700 9px var(--font-interface), "Segoe UI", sans-serif;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.closedSegment span {
+  display: grid;
+  height: 100%;
+  place-items: center;
+}
+
+.repairButton {
+  height: 34px;
+  padding: 0 10px;
+  background: var(--rail);
+  border-color: var(--rail);
+  color: #fff;
+}
+
+.repairButton:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.boardScroller {
+  max-height: 620px;
+}
+
+.monthTable {
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 1060px;
+  width: 100%;
+  table-layout: fixed;
+  background: var(--tile);
+  font-variant-numeric: tabular-nums;
+}
+
+.monthTable th,
+.monthTable td {
+  border-right: 1px solid #dbe2e0;
+  border-bottom: 1px solid #dbe2e0;
+}
+
+.monthTable thead th {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  height: 48px;
+  padding: 4px 2px;
+  background: #dfe6e4;
+  color: #52666a;
+  font-size: 10px;
+  text-align: center;
+  border-bottom: 2px solid #b6c2bf;
+}
+
+.monthTable thead th span,
+.monthTable thead th strong {
+  display: block;
+}
+
+.monthTable thead th strong {
+  margin-top: 2px;
+  color: var(--ink);
+  font-size: 12px;
+}
+
+.monthTable .employeeHeader,
+.monthTable .employeeName {
+  position: sticky;
+  left: 0;
+  z-index: 5;
+  width: 170px;
+  min-width: 170px;
+  text-align: left;
+  background: var(--tile);
+  border-right: 2px solid #b6c2bf;
+}
+
+.monthTable .employeeHeader {
+  z-index: 7;
+  padding-left: 12px;
+  background: #dfe6e4;
+}
+
+.monthTable .employeeName {
+  height: 42px;
+  padding: 0 10px 0 12px;
+  color: #2d4146;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dayCell {
+  height: 42px;
+  padding: 5px 3px;
+  text-align: center;
+  background: #fff;
+}
+
+.statusButton {
+  position: relative;
+  overflow: hidden;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #bdc8c5;
+  border-bottom-width: 2px;
+  border-radius: 2px;
+  background: var(--tile);
+  color: var(--ink);
+  font: 800 10px var(--font-interface), "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+
+.status_work {
+  border-color: #20523b;
+  background: var(--cover);
+  color: #fff;
+}
+
+.status_weekly_off {
+  border-color: #aab8b4;
+  background: var(--tile);
+  color: #4a5a5d;
+}
+
+.status_leave {
+  border-color: #ba9a46;
+  background:
+    repeating-linear-gradient(135deg, #fff5cf 0, #fff5cf 3px, #eadca8 3px, #eadca8 5px);
+  color: #705800;
+}
+
+.status_comp_off {
+  border-color: #8b75b6;
+  background:
+    repeating-linear-gradient(45deg, #eeeafa 0, #eeeafa 3px, #ddd4ef 3px, #ddd4ef 5px);
+  color: #4c3a7e;
+}
+
+.status_holiday {
+  border-color: #7eaaa7;
+  background-color: #e7f2f1;
+  background-image: radial-gradient(#4e807d 0.8px, transparent 0.8px);
+  background-size: 5px 5px;
+  color: #315d5b;
+}
+
+.statusBackup {
+  border: 2px solid var(--backup);
+  border-bottom-width: 2px;
+}
+
+.statusBackup::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 0;
+  height: 0;
+  border-top: 9px solid var(--backup);
+  border-left: 9px solid transparent;
+}
+
+.status_missing {
+  border-style: dashed;
+  border-color: #7d3430;
+  background: #fff3f0;
+  color: #7d3430;
+}
+
+.emptyState,
+.setupState {
+  border: 1px solid #b2bfbc;
+  background: var(--tile);
+}
+
+.emptyState {
+  margin: 12px;
+  padding: 18px;
+}
+
+.setupState {
+  max-width: 680px;
+  margin: 64px auto;
+  padding: 28px;
+  border-left: 5px solid var(--warn);
+}
+
+.setupState h1 {
+  margin: 6px 0 10px;
+  font-family: var(--font-display), "Trebuchet MS", sans-serif;
+  font-size: 32px;
+  letter-spacing: -0.035em;
+}
+
+.setupState p,
+.setupState li,
+.emptyState p {
+  line-height: 1.55;
+}
+
+.setupState code {
+  padding: 2px 4px;
+  background: var(--board);
+  font-size: 0.9em;
+}
+
+.drawer {
+  position: fixed;
+  z-index: 20;
+  top: 44px;
+  right: 0;
+  bottom: 0;
+  width: min(430px, 92vw);
+  overflow-y: auto;
+  border-left: 1px solid #8da09c;
+  background: var(--tile);
+  padding: 18px;
+}
+
+.drawerHeader {
+  justify-content: space-between;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #c8d2cf;
+}
+
+.drawerHeader h2 {
+  font-size: 24px;
+}
+
+.drawerHeader button {
+  width: 52px;
+}
+
+.drawerMeta {
+  justify-content: space-between;
+  margin: 14px 0;
+  min-height: 48px;
+  padding: 8px 10px;
+  border: 1px solid #bdc8c5;
+  background: var(--board);
+  font-size: 12px;
+}
+
+.drawerMeta strong {
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.gapReason {
+  margin: 0 0 18px;
+  color: #59696d;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.drawer h3 {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.fixList {
+  display: grid;
+  gap: 8px;
+}
+
+.fixList article {
+  display: grid;
+  grid-template-columns: 28px 1fr auto;
+  gap: 8px;
+  align-items: start;
+  border: 1px solid #bcc8c5;
+  border-left: 3px solid var(--cover);
+  padding: 10px;
+}
+
+.fixRank {
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  background: var(--rail);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.fixList article strong {
+  font-size: 13px;
+}
+
+.fixList article p,
+.fixList article small {
+  display: block;
+  margin: 3px 0;
+  color: #59696d;
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.fixList button {
+  height: 32px;
+  padding: 0 8px;
+  border-color: var(--rail);
+  color: var(--rail);
+  white-space: nowrap;
+}
+
+.noFixes {
+  padding: 14px;
+  border: 1px solid #cfb13f;
+  background: #fffaf0;
+  font-size: 12px;
+}
+
+.noFixes p {
+  margin: 4px 0 0;
+  color: #59696d;
+  line-height: 1.45;
+}
+
+.statusFieldset {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  margin: 14px 0;
+  padding: 10px;
+  border: 1px solid #bcc8c5;
+}
+
+.statusFieldset legend {
+  padding: 0 5px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.statusFieldset label {
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #d1dad7;
+  padding: 7px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.localNotice {
+  border-left: 3px solid var(--warn);
+  padding: 8px 10px;
+  background: #fffaf0;
+  color: #59696d;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 3px solid #f0b52b;
+  outline-offset: 2px;
+}
+
+.todayGrid,
+.setupGrid,
+.beforeAfter {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.panel,
+.coverageRowPanel,
+.fragileList article,
+.fixRow {
+  border: 1px solid #b2bfbc;
+  background: var(--tile);
+}
+
+.panel {
+  padding: 16px;
+}
+
+.panel h2,
+.coverageRowPanel h2 {
+  margin: 0 0 12px;
+  font-family: var(--font-display), "Trebuchet MS", sans-serif;
+  font-size: 18px;
+}
+
+.metric,
+.metricGap {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--cover);
+  font-size: 36px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.metricGap {
+  color: var(--gap);
+}
+
+.nameList {
+  margin: 0;
+  padding-left: 18px;
+  line-height: 1.8;
+}
+
+.coverageList,
+.fragileList {
+  display: grid;
+  gap: 10px;
+}
+
+.coverageRowPanel {
+  padding: 12px;
+  overflow-x: auto;
+}
+
+.coverageDayGrid {
+  display: grid;
+  grid-template-columns: repeat(31, minmax(28px, 1fr));
+  min-width: 868px;
+  gap: 2px;
+}
+
+.coverageDay,
+.coverageDayClosed,
+.coverageDayGap {
+  min-height: 48px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #b9c7c3;
+  background: #edf6f1;
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.coverageDayGap {
+  border: 2px solid var(--gap);
+  background: #fff3f0;
+  color: var(--gap);
+}
+
+.coverageDayClosed {
+  background:
+    repeating-linear-gradient(135deg, #e1e7e5 0, #e1e7e5 3px, #d6dfdc 3px, #d6dfdc 4px);
+  color: #56696d;
+}
+
+.coverageDay strong,
+.coverageDayClosed strong,
+.coverageDayGap strong,
+.coverageDay span,
+.coverageDayClosed span,
+.coverageDayGap span {
+  display: block;
+  text-align: center;
+}
+
+.personGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(82px, 1fr));
+  gap: 8px;
+}
+
+.person_work,
+.person_weekly_off,
+.person_leave,
+.person_comp_off,
+.person_holiday {
+  min-height: 82px;
+  display: grid;
+  align-content: space-between;
+  border: 1px solid #9fb1ad;
+  border-bottom-width: 3px;
+  background: var(--tile);
+  padding: 8px;
+}
+
+.person_work {
+  background: var(--cover);
+  color: #fff;
+}
+
+.person_weekly_off {
+  background: var(--board);
+}
+
+.person_leave {
+  background:
+    repeating-linear-gradient(135deg, #fff5cf 0, #fff5cf 3px, #eadca8 3px, #eadca8 5px);
+}
+
+.person_comp_off {
+  background:
+    repeating-linear-gradient(45deg, #eeeafa 0, #eeeafa 3px, #ddd4ef 3px, #ddd4ef 5px);
+}
+
+.person_holiday {
+  background:
+    radial-gradient(#4e807d 0.8px, transparent 0.8px),
+    #e7f2f1;
+  background-size: 5px 5px;
+}
+
+.personGrid strong {
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+}
+
+.personGrid span {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.changeForm {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #b2bfbc;
+  background: var(--tile);
+  padding: 12px;
+}
+
+.changeForm label {
+  display: grid;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.changeForm input,
+.changeForm select {
+  height: 36px;
+  min-width: 160px;
+  border: 1px solid #9fada9;
+  background: #fff;
+  color: var(--ink);
+  padding: 0 8px;
+  font: inherit;
+}
+
+.changeForm button {
+  height: 36px;
+  border: 1px solid var(--rail);
+  background: var(--rail);
+  color: #fff;
+  padding: 0 12px;
+  font: 700 12px var(--font-interface), "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+
+.beforeAfter {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 12px;
+}
+
+.beforeAfter section {
+  border: 1px solid #b2bfbc;
+  background: var(--tile);
+  padding: 14px;
+}
+
+.fixRow {
+  display: grid;
+  gap: 3px;
+  margin-top: 8px;
+  border-left: 3px solid var(--cover);
+  padding: 10px;
+}
+
+.fixRow small {
+  color: #59696d;
+}
+
+.fragileList article {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 58px;
+  padding: 12px;
+  border-left: 4px solid var(--gap);
+}
+
+.fragileList article span {
+  color: var(--gap);
+  font-weight: 800;
+}
+
+.setupGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.setupCounts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+}
+
+.setupCounts div {
+  border: 1px solid #c7d1ce;
+  padding: 10px;
+}
+
+.setupCounts dt {
+  color: #59696d;
+  font-size: 11px;
+}
+
+.setupCounts dd {
+  margin: 4px 0 0;
+  font-size: 22px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.inlineAction {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.inlineAction button {
+  min-height: 30px;
+  border: 1px solid #9f3430;
+  background: var(--tile);
+  color: #9f3430;
+  font: 700 11px var(--font-interface), "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+
+@media (max-width: 760px) {
+  .topRail {
+    position: relative;
+    height: auto;
+    min-height: 44px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 0 14px;
+  }
+
+  .railNav {
+    width: 100%;
+    height: 40px;
+    overflow-x: auto;
+  }
+
+  .railNav a {
+    height: 40px;
+    flex: 0 0 auto;
+  }
+
+  .main {
+    padding: 14px 12px 24px;
+  }
+
+  .headingRow {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+    min-height: 0;
+    padding-bottom: 12px;
+  }
+
+  .headingRow h1 {
+    font-size: 28px;
+  }
+
+  .controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .podForm {
+    padding-left: 6px;
+  }
+
+  .podForm label {
+    display: none;
+  }
+
+  .podForm select {
+    min-width: 112px;
+  }
+
+  .coverageSummary span {
+    display: none;
+  }
+
+  .previewBanner {
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .previewBanner button {
+    flex: none;
+  }
+
+  .drawer {
+    top: 44px;
+  }
+
+  .fixList article {
+    grid-template-columns: 28px 1fr;
+  }
+
+  .fixList button {
+    grid-column: 2;
+  }
+
+  .todayGrid,
+  .setupGrid,
+  .beforeAfter,
+  .personGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .personGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .changeForm {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .changeForm input,
+  .changeForm select {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

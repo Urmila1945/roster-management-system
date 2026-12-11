@@ -1,0 +1,28 @@
+:root {
+  color-scheme: light;
+  --board: #eef1f0;
+  --tile: #ffffff;
+  --ink: #17262b;
+  --rail: #1f4e5a;
+  --gap: #c2331f;
+  --warn: #e2a100;
+  --cover: #2f7d5b;
+  --backup: #5b4b9a;
+  background: var(--board);
+  color: var(--ink);
+  font-family: var(--font-interface), "Segoe UI", Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
